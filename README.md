@@ -29,6 +29,9 @@ npm install
 npm run tauri:dev
 ```
 
+The Tauri Rust crate and JavaScript API must use the same minor version. Update
+their version constraints together when upgrading Tauri.
+
 ## Security Posture (v1)
 
 - Least privilege: no shell execution, no unrestricted filesystem access.
